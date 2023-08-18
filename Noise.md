@@ -9,7 +9,7 @@ Donde V1 y V2 son las amplitudes que deben compararse. V1 corresponde a las ampl
 
 Según el [artículo 74](https://www.bcn.cl/leychile/navegar?idNorma=167766) estos son los tiempos máximos de exposición al ruido en horas que puede estar una persona en un día. Si no se tiene Equipo de Protección Auditiva (EPA) el tiempo de exposición corresponde a la cantidad de decibeles, en cambio, si se cuenta con el equipo y este tiene una reducción de 10[dB], se le debe restar 10[dB] a los decibeles detectados para calcular el tiempo de exposición máximo.
 
-| Decibeles | Tiempo de exposición | 
+| Decibeles | Tiempo de exposición hh:mm| 
 |----------|----------|
 | 85 | 8:00 |
 | 86 | 6:21 |
